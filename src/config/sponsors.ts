@@ -50,6 +50,29 @@ export const sponsorTiers: SponsorTier[] = [
         alt: 'DEVFOLIO LOGO',
         eager: true,
       },
+      {
+        // Supplied as a single-colour white mark; recoloured to the site
+        // foreground so it reads against the cream tape window.
+        name: 'CampusKarma',
+        logo: '/sponsors/campuskarma.svg',
+        url: 'https://campuskarma.in',
+        width: 423,
+        height: 373,
+      },
+      {
+        name: 'Cyberwave',
+        logo: '/sponsors/cyberwave.svg',
+        url: 'https://cyberwave.in/',
+        width: 2000,
+        height: 2000,
+      },
+      {
+        name: 'Adaption',
+        logo: '/sponsors/adaption.svg',
+        url: 'https://adaptionlabs.ai/',
+        width: 835,
+        height: 154,
+      },
     ],
   },
   {
@@ -61,13 +84,6 @@ export const sponsorTiers: SponsorTier[] = [
     slots: 4,
     sponsors: [
       {
-        name: 'Regional College of Management',
-        logo: '/sponsors/rcm.png',
-        url: 'https://rcm.ac.in/',
-        width: 2000,
-        height: 820,
-      },
-      {
         name: 'Fueler',
         logo: '/sponsors/fueler.svg',
         url: 'https://fueler.io/',
@@ -75,13 +91,31 @@ export const sponsorTiers: SponsorTier[] = [
         height: 162,
       },
       {
-        // Supplied as a single-colour white mark; recoloured to the site
-        // foreground so it reads against the cream tape window.
-        name: 'CampusKarma',
-        logo: '/sponsors/campuskarma.svg',
-        url: 'https://campuskarma.in',
-        width: 423,
-        height: 373,
+        // Supplied on a navy background; background removed and the white
+        // lettering recoloured so it reads against the cream tape window.
+        name: 'ArgosX',
+        logo: '/sponsors/argosx.svg',
+        url: 'https://getargosx.com',
+        width: 1013,
+        height: 234,
+      },
+      {
+        // Supplied as a light-on-dark wordmark; white recoloured to dark navy,
+        // green dot kept.
+        name: 'Prune',
+        logo: '/sponsors/prune.svg',
+        url: 'https://withprune.com',
+        width: 3856,
+        height: 896,
+      },
+      {
+        // Supplied as white on green; recoloured to the brand green so it
+        // reads against the cream tape window.
+        name: 'Graphify',
+        logo: '/sponsors/graphify.svg',
+        url: 'https://graphify.com',
+        width: 1280,
+        height: 315,
       },
     ],
   },
@@ -92,7 +126,37 @@ export const sponsorTiers: SponsorTier[] = [
     runtime: '45 MIN',
     shell: '#d4a017',
     slots: 4,
-    sponsors: [],
+    sponsors: [
+      {
+        name: 'Featherless',
+        logo: '/sponsors/featherless.svg',
+        url: 'https://featherless.ai/',
+        width: 493,
+        height: 107,
+      },
+      {
+        name: 'Buildory',
+        logo: '/sponsors/buildory.svg',
+        url: 'https://buildory.online/events/hackodisha-6-0',
+        width: 701,
+        height: 152,
+      },
+      {
+        // Full-colour logo; white lettering on the cube is intentional.
+        name: 'Sasthi Infotech',
+        logo: '/sponsors/sasthi.svg',
+        url: '', // TODO: add the sponsor's website
+        width: 454,
+        height: 185,
+      },
+      {
+        name: 'Teamski',
+        logo: '/sponsors/teamski.svg',
+        url: 'https://teamski.in',
+        width: 738,
+        height: 243,
+      },
+    ],
   },
 ];
 
