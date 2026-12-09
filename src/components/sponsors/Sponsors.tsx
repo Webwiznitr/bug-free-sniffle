@@ -55,7 +55,7 @@ function Cassette({
 
   return (
     <li className="@container list-none">
-      {sponsor ? (
+      {sponsor?.url ? (
         <a
           href={sponsor.url}
           target="_blank"
@@ -92,24 +92,27 @@ function Sponsors() {
       </div>
 
       <div className="mx-auto flex max-w-[1728px] flex-col gap-14 px-[6vw] pt-6 pb-24 md:gap-20 md:px-16">
-        {sponsorTiers.map((tier) => (
-          <div key={tier.id} className="flex flex-col items-center">
-            <h3 className="bg-background font-editorial text-foreground flex h-[2.65em] w-fit items-center justify-center rounded-full border-[2.6px] border-black px-[1.5em] text-[16px] font-extrabold tracking-[1.3px] underline shadow-[4px_4px_0px_0px_#000] [text-shadow:0px_5.2px_5.2px_rgba(0,0,0,0.25)] md:text-[26px]">
-              {tier.label}
-            </h3>
+        {sponsorTiers.map((tier) => {
+          const count = Math.max(tier.slots, tier.sponsors.length);
+          return (
+            <div key={tier.id} className="flex flex-col items-center">
+              <h3 className="bg-background font-editorial text-foreground flex h-[2.65em] w-fit items-center justify-center rounded-full border-[2.6px] border-black px-[1.5em] text-[16px] font-extrabold tracking-[1.3px] underline shadow-[4px_4px_0px_0px_#000] [text-shadow:0px_5.2px_5.2px_rgba(0,0,0,0.25)] md:text-[26px]">
+                {tier.label}
+              </h3>
 
-            <ul className="ssm:grid-cols-2 mt-9 grid w-full grid-cols-1 gap-x-8 gap-y-10 md:mt-12 lg:grid-cols-4">
-              {Array.from({ length: tier.slots }, (_, i) => (
-                <Cassette
-                  key={`${tier.id}-${i}`}
-                  tier={tier}
-                  sponsor={tier.sponsors[i]}
-                  flip={i % 2 === 1}
-                />
-              ))}
-            </ul>
-          </div>
-        ))}
+              <ul className="ssm:grid-cols-2 mt-9 grid w-full grid-cols-1 gap-x-8 gap-y-10 md:mt-12 lg:grid-cols-4">
+                {Array.from({ length: count }, (_, i) => (
+                  <Cassette
+                    key={`${tier.id}-${i}`}
+                    tier={tier}
+                    sponsor={tier.sponsors[i]}
+                    flip={i % 2 === 1}
+                  />
+                ))}
+              </ul>
+            </div>
+          );
+        })}
       </div>
 
       <Image

@@ -51,20 +51,18 @@ export const sponsorTiers: SponsorTier[] = [
         eager: true,
       },
       {
-        // Supplied as a single-colour white mark; recoloured to the site
-        // foreground so it reads against the cream tape window.
         name: 'CampusKarma',
         logo: '/sponsors/campuskarma.svg',
         url: 'https://campuskarma.in',
-        width: 423,
-        height: 373,
+        width: 854,
+        height: 233,
       },
       {
         name: 'Cyberwave',
         logo: '/sponsors/cyberwave.svg',
-        url: 'https://cyberwave.in/',
-        width: 2000,
-        height: 2000,
+        url: 'https://cyberwave.com/',
+        width: 1306,
+        height: 240,
       },
       {
         name: 'Adaption',
@@ -117,6 +115,14 @@ export const sponsorTiers: SponsorTier[] = [
         width: 1280,
         height: 315,
       },
+      {
+        // Full-colour logo; white lettering on the cube is intentional.
+        name: 'Sasthi Infotech',
+        logo: '/sponsors/sasthi.svg',
+        url: '', // TODO: add the sponsor's website
+        width: 454,
+        height: 185,
+      },
     ],
   },
   {
@@ -142,13 +148,20 @@ export const sponsorTiers: SponsorTier[] = [
         height: 152,
       },
       {
-        // Full-colour logo; white lettering on the cube is intentional.
-        name: 'Sasthi Infotech',
-        logo: '/sponsors/sasthi.svg',
-        url: '', // TODO: add the sponsor's website
-        width: 454,
-        height: 185,
+        name: 'ResumeFit',
+        logo: '/sponsors/resumefit.svg',
+        url: 'https://resumefit.cc',
+        width: 1012,
+        height: 200,
       },
+      {
+        name: 'Livefolio',
+        logo: '/sponsors/livefolio.svg',
+        url: 'https://livefolio.me',
+        width: 499,
+        height: 144,
+      },
+
       {
         name: 'Teamski',
         logo: '/sponsors/teamski.svg',

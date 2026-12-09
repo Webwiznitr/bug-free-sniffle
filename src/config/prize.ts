@@ -11,7 +11,7 @@ export const pricingTiers: TierConfig[] = [
   {
     id: 'platinum',
     title: 'PLATINUM',
-    price: '₹30,000',
+    price: '₹20,000',
     bgClasses: 'bg-[#E3442E] lg:bg-[#2A5266]',
     layoutClasses: ' w-[48vw] md:w-[50vw] ',
     hasTextShadow: true,
